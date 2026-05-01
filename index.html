@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAI Timepieces Authenticator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-decoration"></div> <!-- Luxury background glow -->
+
+    <div class="luxury-container">
+        <header>
+            <h1 class="brand-title">CAI TIMEPIECES</h1>
+            <p class="tagline">EXPERT AUTHENTICATION SERVICE</p>
+            <div class="gold-shimmer"></div>
+        </header>
+
+        <div class="appraiser-grid">
+            <!-- Left Side: Selection -->
+            <div class="control-panel">
+                <div class="input-field">
+                    <label>Search Collection</label>
+                    <input type="text" id="watchSearch" placeholder="Type Brand (e.g. Rolex, Omega)..." oninput="filterWatches()">
+                </div>
+                
+                <div class="input-field">
+                    <label>Select Reference</label>
+                    <select id="watchModel">
+                        <!-- Populated dynamically -->
+                    </select>
+                </div>
+
+                <div class="options">
+                    <label class="premium-check">
+                        <input type="checkbox" id="isNOS">
+                        <span class="checkmark"></span> NOS / Mint Condition
+                    </label>
+                    <label class="premium-check">
+                        <input type="checkbox" id="isAftermarket">
+                        <span class="checkmark"></span> Aftermarket Parts Check
+                    </label>
+                </div>
+
+                <button id="appraiseBtn">EXECUTE APPRAISAL</button>
+            </div>
+
+            <!-- Right Side: Valuation -->
+            <div class="valuation-panel">
+                <div class="valuation-card">
+                    <h3>Market Valuation</h3>
+                    <div id="priceOutput">₱ 0,000</div>
+                    <div class="status-box" id="statusOutput">Awaiting selection...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

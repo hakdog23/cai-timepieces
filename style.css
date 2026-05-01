@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    background: #000;
+    color: #D4AF37;
+    font-family: 'Garamond', 'Georgia', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.bg-decoration {
+    position: absolute;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.luxury-container {
+    position: relative;
+    width: 90%;
+    max-width: 900px; /* Smaller, focused width */
+    background: rgba(10, 10, 10, 0.95);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 40px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.9);
+}
+
+.brand-title {
+    font-size: 2.8rem;
+    letter-spacing: 8px;
+    margin: 0;
+    text-align: center;
+    font-weight: 900;
+    text-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+.tagline {
+    text-align: center;
+    font-size: 0.7rem;
+    letter-spacing: 4px;
+    color: #888;
+    margin: 10px 0;
+}
+
+.gold-shimmer {
+    height: 1px;
+    width: 60%;
+    background: linear-gradient(to right, transparent, #D4AF37, #fff, #D4AF37, transparent);
+    margin: 20px auto 40px;
+}
+
+.appraiser-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.input-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-field label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+input, select {
+    background: #000;
+    border: 1px solid #222;
+    color: #fff;
+    padding: 12px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus { border-color: #D4AF37; }
+
+.premium-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-size: 0.8rem;
+    color: #ccc;
+    cursor: pointer;
+}
+
+button {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(45deg, #D4AF37, #F2D479);
+    color: #000;
+    border: none;
+    font-weight: bold;
+    letter-spacing: 3px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover { background: #fff; box-shadow: 0 0 20px #D4AF37; }
+
+/* Result Panel Styling */
+.valuation-panel {
+    display: flex;
+    align-items: center;
+    border-left: 1px solid #222;
+    padding-left: 40px;
+}
+
+.valuation-card h3 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+#priceOutput {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #fff;
+    margin: 10px 0;
+}
+
+.status-box {
+    display: inline-block;
+    border: 1px solid #333;
+    padding: 5px 15px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    color: #777;
+}
